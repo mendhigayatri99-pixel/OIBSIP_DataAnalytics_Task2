@@ -30,9 +30,9 @@ To analyze customer data and identify meaningful customer segments that can help
 - Colab Notebook:https://colab.research.google.com/drive/1xZWGmVpFGxXkgu29kMHKdgmPXKDf5POg?usp=sharing
 - Demo Video:https://drive.google.com/file/d/1glGTOCUUNWspObmeUlcNeilB6DAgixYo/view?usp=sharing
 
-## 📈 Outcome
+##  Outcome
 Successfully segmented customers into distinct groups based on purchasing behavior. These segments can help businesses personalize marketing strategies, improve retention, and optimize sales.
 
 ---
 
-⭐ This project is part of Oasis Infobyte Data Analytics Internship.
+ This project is part of Oasis Infobyte Data Analytics Internship.
